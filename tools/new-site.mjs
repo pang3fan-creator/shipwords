@@ -12,15 +12,12 @@ import { ROOT, siteDirs, TOOLS_ROOT } from './lib.mjs';
 const SKIP = new Set([
   'node_modules',
   'dist',
-  '.wrangler',
   '.output',
   '.tanstack',
   '.preview',
   'paraglide',
-  '.dev.vars',
   '.env',
   '.data',
-  'worker-configuration.d.ts',
 ]);
 const SKIP_FILE = /routeTree\.gen\.ts$/;
 

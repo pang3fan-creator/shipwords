@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://shipwords.dev/sitemap.xml

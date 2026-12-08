@@ -31,8 +31,6 @@ const RULES = [
   {
     name: 'GA4 measurement ID',
     pattern: /\bG-[A-Z0-9]{8,12}\b/g,
-    // The project website's own tag is public by nature.
-    ok: (_, rel) => rel === 'apps/www/public/analytics.js',
   },
   {
     name: 'UUID (D1 database, account or deployment ID)',

@@ -4,7 +4,6 @@
     "includes": [
       "**",
       "!**/routeTree.gen.ts",
-      "!**/worker-configuration.d.ts",
       "!**/src/paraglide",
       "!**/migrations/meta",
       "!**/*.gen.ts",
@@ -35,7 +34,7 @@
   },
   "overrides": [
     {
-      "includes": ["sites/**", "templates/**", "apps/**"],
+      "includes": ["sites/**", "templates/**"],
       "linter": {
         "rules": {
           "style": {
