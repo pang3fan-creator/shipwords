@@ -413,6 +413,7 @@ test('check-public: flags real-looking emails, IDs and live keys, accepts placeh
   );
   assert.equal(bad.length, 5);
   assert.match(bad[0], /wrangler.jsonc:1: email/);
+  assert.deepEqual(scanPublic('apps/www/public/analytics.js', 'G-PJDL19FZTG'), []);
   assert.equal(isScanned('packages/core/test/auth.test.ts'), false);
   assert.equal(isScanned('sites/x/migrations/meta/0_snapshot.json'), false);
   assert.equal(isScanned('pnpm-lock.yaml'), false);

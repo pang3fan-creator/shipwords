@@ -1,5 +1,5 @@
 {
-  // Ctrl+Shift+P → Tasks: Run Task. Each site task runs in a fixed directory (template, tinydeskai-example).
+  // Ctrl+Shift+P → Tasks: Run Task. Each site task runs in a fixed directory (template, tinydeskai-example, www).
   "version": "2.0.0",
   "tasks": [
     {
@@ -103,6 +103,15 @@
       "type": "shell",
       "command": "node ../../tools/stripe-listen.mjs",
       "options": { "cwd": "${workspaceFolder}/sites/tinydeskai-example" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "reveal": "always" }
+    },
+    {
+      "label": "www: dev server (port 6190)",
+      "type": "shell",
+      "command": "pnpm dev",
+      "options": { "cwd": "${workspaceFolder}/apps/www" },
       "isBackground": true,
       "problemMatcher": [],
       "presentation": { "panel": "dedicated", "reveal": "always" }

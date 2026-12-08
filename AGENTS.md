@@ -10,6 +10,7 @@ One site per keyword: every site shares `packages/`, and each site under `sites/
 | `packages/jobs`     | Async generation jobs (job runs on Postgres), upstream adapters (Yir, mock), object storage, compose service | Same as above                                                                           |
 | `templates/ai-site` | AI site template, copied by `pnpm new-site`                                                                  | The template itself must pass `pnpm check`                                              |
 | `sites/<site>`      | A complete TanStack Start app                                                                                | Depends only on packages; **never import another site** (Biome and check-site block it) |
+| `apps/<sidecar>`    | Small Workers that belong to no single site (`apps/www`: a static site)                                      | Each has its own README stating its boundary                                            |
 | `tools/`            | Repo scripts, Node built-in modules only                                                                     | Every script has tests (`pnpm test:tools`)                                              |
 - Pass site differences into packages through `site.config.ts` and `site.models.ts`. Never put a site name in packages.
 - Pages, components, styles and copy belong to the site. Write the site's `DESIGN.md` before changing styles; each site must look distinct from the others.

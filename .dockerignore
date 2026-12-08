@@ -10,6 +10,7 @@
 **/dist
 **/.output
 **/.preview
+**/.wrangler
 **/.tanstack
 **/.data
 **/*.tsbuildinfo

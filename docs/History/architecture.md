@@ -68,6 +68,7 @@ shipwords/
     start.mjs  migrate.mjs  production server (srvx) and the migration step
     Dockerfile  compose.yaml  .env.example  the image, the containers on one machine, the settings it reads
 
+  apps/www/             a static site on Workers: HTML, CSS and JS in public/, one Worker that only proxies /stats/*
   tools/                repo scripts with tests: new-site, check-site, list-sites, setup-worktree, dev-port, stripe-listen
 ```
 

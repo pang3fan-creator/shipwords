@@ -16,6 +16,7 @@
   "typescript.tsdk": "node_modules/typescript/lib",
 
   "files.exclude": {
+    "**/.wrangler": true,
     "**/.tanstack": true
   },
   "search.exclude": {
@@ -23,9 +24,11 @@
     "**/dist": true,
     "**/.preview": true,
     "**/.output": true,
+    "**/.wrangler": true,
     "**/.tanstack": true,
     "**/routeTree.gen.ts": true,
     "**/src/paraglide": true,
+    "**/worker-configuration.d.ts": true,
     "pnpm-lock.yaml": true
   },
   "files.watcherExclude": {
@@ -33,6 +36,7 @@
     "**/dist/**": true,
     "**/.preview/**": true,
     "**/.output/**": true,
+    "**/.wrangler/**": true,
     "**/.tanstack/**": true
   }
 }
